@@ -1,0 +1,47 @@
+trip_id,type,trip_group,mode_binary,departure,destination,start_date,end_date,duration_days,year,month,start_weekday,academic_stage,in_break_month,lat,lon,distance_km,exams_during,all_during,exams_pre_7d,exams_pre_14d,all_pre_14d,exams_post_7d,exams_post_14d,all_post_14d,days_since_last_exam,days_until_next_exam,days_since_last_obl,days_until_next_obl,free_window_obl,asymmetry_obl,within_7d_post_obl
+1,domestic,yalova,Yalova,İstanbul,Yalova,2023-03-22,2023-03-26,5,2023,3,Wednesday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,0,0,3,0,0,4,,20.0,,20.0,,,0
+2,domestic,yalova,Yalova,İstanbul,Yalova,2023-05-04,2023-05-09,6,2023,5,Thursday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,1,2,4,0,0,1,5.0,24.0,5.0,24.0,34.0,19.0,1
+3,domestic,yalova,Yalova,İstanbul,Yalova,2023-06-13,2023-06-23,11,2023,6,Tuesday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,2,6,6,0,0,0,6.0,141.0,6.0,141.0,157.0,135.0,1
+4,domestic,yalova,Yalova,İstanbul,Yalova,2023-06-24,2023-07-07,14,2023,6,Saturday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,17.0,127.0,17.0,127.0,157.0,110.0,0
+5,domestic,yalova,Yalova,İstanbul,Yalova,2023-07-18,2023-07-23,6,2023,7,Tuesday,Kadir Has (2023-2024),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,41.0,111.0,41.0,111.0,157.0,70.0,0
+6,domestic,yalova,Yalova,İstanbul,Yalova,2023-07-31,2023-08-11,12,2023,7,Monday,Kadir Has (2023-2024),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,54.0,92.0,54.0,92.0,157.0,38.0,0
+7,abroad,abroad,Flight,İstanbul,Sofia,2023-08-17,2023-08-18,2,2023,8,Thursday,Kadir Has (2023-2024),1,42.6977,23.3219,504.6,0,0,0,0,0,0,0,0,71.0,85.0,71.0,85.0,157.0,14.0,0
+8,abroad,abroad,Flight,İstanbul,Rome,2023-08-19,2023-08-22,4,2023,8,Saturday,Kadir Has (2023-2024),1,41.9028,12.4964,1375.0,0,0,0,0,0,0,0,0,73.0,81.0,73.0,81.0,157.0,8.0,0
+9,domestic,yalova,Yalova,İstanbul,Yalova,2023-10-04,2023-10-14,11,2023,10,Wednesday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,119.0,28.0,119.0,28.0,157.0,-91.0,0
+10,domestic,yalova,Yalova,İstanbul,Yalova,2023-12-06,2023-12-07,2,2023,12,Wednesday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,1,3,3,1,1,1,1.0,2.0,1.0,2.0,4.0,1.0,1
+11,domestic,yalova,Yalova,İstanbul,Yalova,2024-01-17,2024-01-20,4,2024,1,Wednesday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,3,5,5,0,0,0,1.0,63.0,1.0,63.0,67.0,62.0,1
+12,abroad,abroad,Flight,İstanbul,Copenhagen,2024-01-27,2024-01-31,5,2024,1,Saturday,Kadir Has (2023-2024),0,55.6761,12.5683,2021.6,0,0,0,1,1,0,0,0,11.0,52.0,11.0,52.0,67.0,41.0,0
+13,domestic,yalova,Yalova,İstanbul,Yalova,2024-03-08,2024-03-22,15,2024,3,Friday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,0,0,0,2,3,3,52.0,1.0,52.0,1.0,67.0,-51.0,0
+14,abroad,abroad,Flight,İstanbul,Thessaloniki,2024-04-10,2024-04-13,4,2024,4,Wednesday,Kadir Has (2023-2024),0,40.6401,22.9444,509.3,0,0,1,1,1,0,0,0,7.0,22.0,7.0,22.0,32.0,15.0,1
+15,domestic,yalova,Yalova,İstanbul,Yalova,2024-05-12,2024-05-18,7,2024,5,Sunday,Kadir Has (2023-2024),0,40.65,29.2667,46.6,0,0,2,2,2,0,2,2,1.0,12.0,1.0,12.0,19.0,11.0,1
+16,abroad,abroad,Flight,İstanbul,London,2024-06-15,2024-07-14,30,2024,6,Saturday,Kadir Has (2023-2024),0,51.5072,-0.1276,2500.8,0,0,1,2,2,0,0,0,6.0,111.0,6.0,111.0,146.0,105.0,1
+17,domestic,yalova,Yalova,İstanbul,Yalova,2024-07-17,2024-07-20,4,2024,7,Wednesday,Kadir Has (2023-2024),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,38.0,105.0,38.0,105.0,146.0,67.0,0
+18,abroad,abroad,Flight,İstanbul,Paris,2024-07-25,2024-07-31,7,2024,7,Thursday,Kadir Has (2023-2024),1,48.8566,2.3522,2255.6,0,0,0,0,0,0,0,0,46.0,94.0,46.0,94.0,146.0,48.0,0
+19,domestic,yalova,Yalova,İstanbul,Yalova,2024-08-18,2024-08-26,9,2024,8,Sunday,Kadir Has (2023-2024),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,70.0,68.0,70.0,68.0,146.0,-2.0,0
+20,domestic,yalova,Yalova,İstanbul,Yalova,2024-09-19,2024-09-22,4,2024,9,Thursday,Sabancı Core (2024-2025),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,0,102.0,41.0,102.0,41.0,146.0,-61.0,0
+21,domestic,yalova,Yalova,İstanbul,Yalova,2024-11-12,2024-11-15,4,2024,11,Tuesday,Sabancı Core (2024-2025),0,40.65,29.2667,46.6,0,0,2,3,3,2,3,4,2.0,1.0,2.0,1.0,6.0,-1.0,1
+22,domestic,yalova,Yalova,İstanbul,Yalova,2024-12-12,2024-12-13,2,2024,12,Thursday,Sabancı Core (2024-2025),0,40.65,29.2667,46.6,0,0,2,3,4,0,0,2,4.0,20.0,4.0,20.0,25.0,16.0,1
+23,abroad,abroad,Flight,İstanbul,Budapest,2024-12-14,2024-12-18,5,2024,12,Saturday,Sabancı Core (2024-2025),0,47.4979,19.0402,1069.5,0,0,2,3,4,0,0,2,6.0,15.0,6.0,15.0,25.0,9.0,1
+24,abroad,abroad,Flight,İstanbul,Vienna,2025-02-05,2025-02-09,5,2025,2,Wednesday,Sabancı Core (2024-2025),1,48.2082,16.3738,1276.5,0,0,0,0,0,0,0,0,28.0,34.0,2.0,34.0,40.0,32.0,1
+25,domestic,yalova,Yalova,İstanbul,Yalova,2025-02-27,2025-03-04,6,2025,2,Thursday,Sabancı Core (2024-2025),1,40.65,29.2667,46.6,0,0,0,0,0,0,1,4,50.0,11.0,24.0,11.0,40.0,-13.0,0
+26,domestic,yalova,Yalova,İstanbul,Yalova,2025-04-22,2025-05-01,10,2025,4,Tuesday,Sabancı Core (2024-2025),0,40.65,29.2667,46.6,0,0,0,2,3,0,1,4,10.0,9.0,10.0,9.0,28.0,-1.0,0
+27,abroad,abroad,Flight,İstanbul,Tokyo,2025-06-09,2025-06-19,11,2025,6,Monday,Sabancı Core (2024-2025),0,35.6762,139.6503,8943.2,0,0,0,2,2,0,0,0,10.0,43.0,10.0,2.0,22.0,-8.0,0
+28,domestic,yalova,Yalova,İstanbul,Yalova,2025-07-16,2025-07-28,13,2025,7,Wednesday,Sabancı Core (2024-2025),1,40.65,29.2667,46.6,0,0,0,0,0,1,2,3,47.0,4.0,1.0,4.0,17.0,3.0,1
+29,domestic,yalova,Yalova,İstanbul,Yalova,2025-08-15,2025-08-21,7,2025,8,Friday,Sabancı Core (2024-2025),1,40.65,29.2667,46.6,0,0,0,2,3,2,2,3,10.0,4.0,10.0,4.0,20.0,-6.0,0
+30,abroad,abroad,Flight,İstanbul,London,2025-08-30,2025-09-27,29,2025,8,Saturday,Sabancı Core (2024-2025),1,51.5072,-0.1276,2500.8,0,0,2,2,3,0,0,0,4.0,42.0,4.0,42.0,74.0,38.0,1
+31,domestic,yalova,Yalova,İstanbul,Yalova,2025-10-30,2025-11-07,9,2025,10,Thursday,Sabancı IE Upper (2025-2027),0,40.65,29.2667,46.6,0,0,0,0,0,2,5,6,65.0,1.0,65.0,1.0,74.0,-64.0,0
+32,abroad,abroad,Flight,İstanbul,London,2025-12-14,2025-12-19,6,2025,12,Sunday,Sabancı IE Upper (2025-2027),0,51.5072,-0.1276,2500.8,0,1,1,2,3,0,0,1,1.0,16.0,1.0,16.0,22.0,15.0,1
+33,abroad,abroad,Flight,İstanbul,Vienna,2026-01-15,2026-01-22,8,2026,1,Thursday,Sabancı IE Upper (2025-2027),0,48.2082,16.3738,1276.5,0,0,4,6,6,0,0,0,4.0,65.0,4.0,65.0,76.0,61.0,1
+34,domestic,yalova,Yalova,İstanbul,Yalova,2026-02-23,2026-03-05,11,2026,2,Monday,Sabancı IE Upper (2025-2027),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,3,43.0,23.0,43.0,23.0,76.0,-20.0,0
+35,domestic,yalova,Yalova,İstanbul,Yalova,2026-03-14,2026-03-19,6,2026,3,Saturday,Sabancı IE Upper (2025-2027),0,40.65,29.2667,46.6,0,0,0,0,3,0,1,4,62.0,9.0,62.0,9.0,76.0,-53.0,0
+36,abroad,abroad,Flight,İstanbul,Milan,2026-06-15,2026-06-19,5,2026,6,Monday,Sabancı IE Upper (2025-2027),0,45.4642,9.19,1672.9,0,0,2,5,6,0,0,0,5.0,52.0,5.0,52.0,61.0,47.0,1
+37,domestic,yalova,Yalova,İstanbul,Yalova,2026-06-20,2026-06-27,8,2026,6,Saturday,Sabancı IE Upper (2025-2027),0,40.65,29.2667,46.6,0,0,0,3,4,0,0,3,10.0,44.0,10.0,44.0,61.0,34.0,0
+38,abroad,abroad,Flight,İstanbul,Rhodes,2026-07-02,2026-07-04,3,2026,7,Thursday,Sabancı IE Upper (2025-2027),1,36.4341,28.2176,512.9,0,0,0,0,0,0,0,8,22.0,37.0,22.0,37.0,61.0,15.0,0
+39,domestic,domestic_flight,Flight,İstanbul,Bodrum,2026-08-24,2026-08-28,5,2026,8,Monday,Sabancı IE Upper (2025-2027),1,37.0344,27.4305,461.6,0,0,2,4,9,0,0,0,1.0,77.0,1.0,77.0,82.0,76.0,1
+40,abroad,abroad,Flight,İstanbul,Miami,2026-09-13,2026-09-22,10,2026,9,Sunday,Sabancı IE Upper (2025-2027),1,25.7617,-80.1918,9612.2,0,0,0,0,0,0,0,0,21.0,52.0,21.0,52.0,82.0,31.0,0
+41,domestic,yalova,Yalova,İstanbul,Yalova,2026-09-30,2026-10-04,5,2026,9,Wednesday,Sabancı IE Upper (2025-2027),1,40.65,29.2667,46.6,0,0,0,0,0,0,0,1,38.0,40.0,38.0,40.0,82.0,2.0,0
+42,domestic,domestic_flight,Flight,İstanbul,Antalya,2026-11-23,2026-11-24,2,2026,11,Monday,Sabancı IE Upper (2025-2027),0,36.8969,30.7133,481.1,1,2,1,3,7,0,2,6,1.0,0.0,1.0,0.0,2.0,-1.0,1
+43,abroad,abroad,Flight,İstanbul,Berlin,2026-11-27,2026-11-30,4,2026,11,Friday,Sabancı IE Upper (2025-2027),0,52.52,13.405,1737.9,0,2,2,4,10,1,2,5,3.0,5.0,3.0,5.0,11.0,2.0,1
+44,domestic,yalova,Yalova,İstanbul,Yalova,2026-12-01,2026-12-04,4,2026,12,Tuesday,Sabancı IE Upper (2025-2027),0,40.65,29.2667,46.6,0,0,1,2,8,2,3,8,7.0,1.0,7.0,1.0,11.0,-6.0,1
+45,domestic,domestic_flight,Flight,İstanbul,Antalya,2026-12-11,2026-12-13,3,2026,12,Friday,Sabancı IE Upper (2025-2027),0,36.8969,30.7133,481.1,0,1,2,2,5,2,2,8,3.0,4.0,3.0,4.0,9.0,1.0,1
+46,abroad,abroad,Flight,İstanbul,Prag,2027-01-17,2027-01-21,5,2027,1,Sunday,Sabancı IE Upper (2025-2027),0,50.0755,14.4378,1511.4,0,0,1,5,6,0,0,0,4.0,,4.0,,,,1

@@ -1,0 +1,213 @@
+type,name,date
+homework,Kadir Has University exam/assignment/quiz,11/03/2023
+homework,Kadir Has University exam/assignment/quiz,14/03/2023
+homework,Kadir Has University exam/assignment/quiz,18/03/2023
+quiz,Kadir Has University exam/assignment/quiz,29/03/2023
+homework,Kadir Has University exam/assignment/quiz,02/04/2023
+quiz,Kadir Has University exam/assignment/quiz,05/04/2023
+assignment,Kadir Has University exam/assignment/quiz,07/04/2023
+exam,Kadir Has University exam/assignment/quiz,15/04/2023
+exam,Kadir Has University exam/assignment/quiz,15/04/2023
+exam,Kadir Has University exam/assignment/quiz,16/04/2023
+homework,Kadir Has University exam/assignment/quiz,19/04/2023
+exam,Kadir Has University exam/assignment/quiz,25/04/2023
+exam,Kadir Has University exam/assignment/quiz,29/04/2023
+homework,Kadir Has University exam/assignment/quiz,03/05/2023
+quiz,Kadir Has University exam/assignment/quiz,03/05/2023
+quiz,Kadir Has University exam/assignment/quiz,10/05/2023
+homework,Kadir Has University exam/assignment/quiz,28/05/2023
+exam,Kadir Has University exam/assignment/quiz,02/06/2023
+exam,Kadir Has University exam/assignment/quiz,03/06/2023
+exam,Kadir Has University exam/assignment/quiz,04/06/2023
+exam,Kadir Has University exam/assignment/quiz,05/06/2023
+exam,Kadir Has University exam/assignment/quiz,07/06/2023
+exam,Kadir Has University exam/assignment/quiz,07/06/2023
+exam,Kadir Has University exam/assignment/quiz,11/11/2023
+exam,Kadir Has University exam/assignment/quiz,18/11/2023
+exam,Kadir Has University exam/assignment/quiz,18/11/2023
+exam,Kadir Has University exam/assignment/quiz,23/11/2023
+exam,Kadir Has University exam/assignment/quiz,25/11/2023
+exam,Kadir Has University exam/assignment/quiz,05/12/2023
+exam,Kadir Has University exam/assignment/quiz,09/12/2023
+exam,Kadir Has University exam/assignment/quiz,26/12/2023
+exam,Kadir Has University exam/assignment/quiz,06/01/2024
+exam,Kadir Has University exam/assignment/quiz,09/01/2024
+exam,Kadir Has University exam/assignment/quiz,11/01/2024
+exam,Kadir Has University exam/assignment/quiz,12/01/2024
+exam,Kadir Has University exam/assignment/quiz,16/01/2024
+exam,Kadir Has University exam/assignment/quiz,23/03/2024
+exam,Kadir Has University exam/assignment/quiz,24/03/2024
+exam,Kadir Has University exam/assignment/quiz,03/04/2024
+exam,Kadir Has University exam/assignment/quiz,05/05/2024
+exam,Kadir Has University exam/assignment/quiz,11/05/2024
+exam,Kadir Has University exam/assignment/quiz,30/05/2024
+exam,Kadir Has University exam/assignment/quiz,31/05/2024
+exam,Kadir Has University exam/assignment/quiz,05/06/2024
+exam,Kadir Has University exam/assignment/quiz,09/06/2024
+homework,IF100 take home 1,22/10/2024
+exam,MATH101 midterm 1,02/11/2024
+exam,IF100 midterm 1,09/11/2024
+exam,MATH201 midterm 1,10/11/2024
+exam,NS101 midterm,16/11/2024
+exam,SPS101 midterm,17/11/2024
+homework,IF100 take home 2,19/11/2024
+exam,HIST191 midterm,24/11/2024
+exam,MATH101 midterm 2,30/11/2024
+homework,IF100 take home 3,03/12/2024
+exam,MATH201 midterm 2,08/12/2024
+exam,IF100 midterm 2,08/12/2024
+assignment,SPS101 synthesis paper assignment,20/12/2024
+assignment,SPS101 bonus assignment,22/12/2024
+exam,HIST191 final,02/01/2025
+exam,MATH101 final,03/01/2025
+exam,SPS101 final,04/01/2025
+exam,MATH201 final,05/01/2025
+exam,NS101 final,07/01/2025
+exam,SPS101 final,08/01/2025
+homework,IF100 take home 1,05/03/2025
+exam,MATH102 midterm 1,15/03/2025
+assignment,SPS102 Research proposal video assignment,16/03/2025
+quiz,HIST191 quiz 1,18/03/2025
+exam,NS102 midterm,22/03/2025
+homework,IF100 take home 2,29/03/2025
+exam,SPS102 midterm,05/04/2025
+assignment,PROJ201 proposal report,07/04/2025
+homework,IF100 take home 3,09/04/2025
+exam,HIST191 midterm,12/04/2025
+exam,IF100 midterm,12/04/2025
+homework,IF100 take home 4,04/05/2025
+exam,MATH102 midterm 2,10/05/2025
+quiz,HIST191 quiz 2,13/05/2025
+assignment,SPS102 research paper assignment,15/05/2025
+exam,NS102 final,17/05/2025
+exam,IF100 final,24/05/2025
+exam,MATH102 final,24/05/2025
+homework,IF100 take home 5,25/05/2025
+exam,SPS102 final,30/05/2025
+exam,HIST191 final,30/05/2025
+exam,MATH203 midterm,01/08/2025
+exam,IF100 midterm,05/08/2025
+homework,IF100 take home 2,08/08/2025
+homework,IF100 take home 3,23/08/2025
+exam,IF100 final,25/08/2025
+exam,MATH203 final,26/08/2025
+exam,ENS205 midterm 1,08/11/2025
+exam,ENS208 Midterm 1,09/11/2025
+quiz,HIST192 quiz 1,12/11/2025
+exam,HIST192 midterm,15/11/2025
+exam,HUM202 Midterm,19/11/2025
+exam,ACC201 Midterm,21/11/2025
+exam,MATH306 midterm,29/11/2025
+exam,ENS205 Midterm 2,06/12/2025
+quiz,HIST192 quiz 2,11/12/2025
+exam,ENS208 Midterm 2,13/12/2025
+assignment,HUM202 movie assignment,15/12/2025
+assignment,HUM202 museum assignment,25/12/2025
+exam,MATH306 final,04/01/2026
+exam,ENS208 final,05/01/2026
+exam,ACC201 final,08/01/2026
+exam,ENS205 final,09/01/2026
+exam,HIST192 final,09/01/2026
+exam,HUM202 final,11/01/2026
+quiz,IE305 quiz 1,06/03/2026
+quiz,IE305 quiz 2,13/03/2026
+quiz,IE311 quiz 2,13/03/2026
+lab,IE311 lab 1,24/03/2026
+quiz,IE305 quiz 3,27/03/2026
+quiz,IE311 quiz 3,27/03/2026
+exam,IE311 midterm 1,28/03/2026
+quiz,IE305 quiz 4,03/04/2026
+exam,SPS303 midterm,03/04/2026
+homework,DSA201 take home 1,05/04/2026
+exam,IE305 midterm,09/04/2026
+exam,IE405 midterm,14/04/2026
+lab,IE311 lab 2,14/04/2026
+homework,DSA201 take home 2,17/04/2026
+quiz,IE305 quiz 5,17/04/2026
+quiz,IE311 quiz 4,17/04/2026
+lab,IE311 lab 3,28/04/2026
+project,IE305 project step 1,29/04/2026
+exam,IE311 midterm 2,03/05/2026
+lab,IE311 lab 4,05/05/2026
+quiz,IE305 quiz 6,08/05/2026
+quiz,IE311 quiz 5,08/05/2026
+project,IE305 project step 2,11/05/2026
+quiz,IE305 quiz 7,15/05/2026
+project,IE305 project step 3,20/05/2026
+quiz,IE305 quiz 8,22/05/2026
+quiz,IE311 quiz 6,29/05/2026
+exam,IE405 final,01/06/2026
+exam,IE311 final,05/06/2026
+exam,SPS303 final,07/06/2026
+exam,IE305 final,08/06/2026
+exam,DSA201 final,10/06/2026
+homework,DSA201 take home 3,11/06/2026
+lab,IE312 lab 1,07/07/2026
+quiz,IE312 lab 1 quiz,07/07/2026
+assignment,IE312 recitation assignment 1,09/07/2026
+lab,IE312 lab 2,13/07/2026
+quiz,IE312 lab 2 quiz 2,13/07/2026
+lab,IE312 lab 3,14/07/2026
+quiz,IE312 lab 3 quiz,14/07/2026
+assignment,IE312 recitation assignment 2,16/07/2026
+lab,IE312 lab 4,20/07/2026
+quiz,IE312 lab 4 quiz,20/07/2026
+lab,IE312 lab 5,21/07/2026
+quiz,IE312 lab 5 quiz,21/07/2026
+assignment,IE312 recitation assignment 3,23/07/2026
+lab,IE312 lab 6,27/07/2026
+quiz,IE312 lab 6 quiz,27/07/2026
+assignment,IE303 in class,29/07/2026
+assignment,IE312 recitation assignment 4,30/07/2026
+homework,IE303 homework 1,31/07/2026
+lab,IE312 lab 7,04/08/2026
+quiz,IE312 lab 7 quiz,04/08/2026
+homework,IE303 homework 2,06/08/2026
+assignment,IE312 recitation assignment 5,06/08/2026
+exam,IE303 midterm,10/08/2026
+lab,IE312 lab 8,10/08/2026
+quiz,IE312 lab 8 quiz,10/08/2026
+lab,IE312 lab 9,11/08/2026
+quiz,IE312 lab 9 quiz,11/08/2026
+exam,IE312 midterm,13/08/2026
+homework,IE303 homework 3,17/08/2026
+exam,IE303 final,22/08/2026
+exam,IE312 final,23/08/2026
+assignment,ENS491 workshop 1,17/10/2026
+assignment,ENS491 workshop 2,24/10/2026
+project,ENRG420 project 1,01/11/2026
+assignment,ENS491 draft proposal,01/11/2026
+quiz,IE413 quiz 1,03/11/2026
+assignment,ENS491 case study 1,04/11/2026
+assignment,ENS491 workshop 3,07/11/2026
+homework,IE413 Exercise 1,13/11/2026
+exam,IE401 midterm,13/11/2026
+assignment,ENS491 workshop 4,14/11/2026
+exam,DSA210 midterm,15/11/2026
+quiz,IE413 quiz 2,17/11/2026
+project,IE413 project step 1,20/11/2026
+exam,IE313 midterm 1,22/11/2026
+project,ENRG420 project 2,23/11/2026
+exam,ENRG420 project 1 exam,24/11/2026
+assignment,ENS491 case study 2,25/11/2026
+assignment,ENS491 proposal,29/11/2026
+project,DSA210 project step 1,30/11/2026
+assignment,ENS491 workshop 5,05/12/2026
+exam,IE413 midterm,05/12/2026
+exam,ENRG420 project 2 exam,08/12/2026
+project,ENRG420 project 3,13/12/2026
+project,IE413 project step 2,14/12/2026
+quiz,IE413 quiz 3,15/12/2026
+assignment,ENS491 case study 3,16/12/2026
+exam,ENRG420 project 3 exam,17/12/2026
+assignment,ENS491 workshop 6,19/12/2026
+exam,IE313 midterm 2,19/12/2026
+project,ENRG420 project 4,22/12/2026
+quiz,IE413 quiz 4,24/12/2026
+exam,ENRG420 project 4 exam,29/12/2026
+project,ENRG420 project 5,03/01/2027
+exam,ENRG420 project 5 exam,05/01/2027
+exam,IE401 final,05/01/2027
+exam,DSA210 final,06/01/2027
+exam,IE313 final,08/01/2027
+exam,IE413 final,13/01/2027
